@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# JetBrains IDE project files
+.idea/
+*.iml
+
+# Build outputs
+dist/
+out/
+theme-plugin/build/
+
+# Gradle local caches
+theme-plugin/.gradle/
+theme-plugin/.intellijPlatform/

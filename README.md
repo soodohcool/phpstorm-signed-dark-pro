@@ -14,13 +14,25 @@ A dark theme for [PhpStorm](https://www.jetbrains.com/phpstorm/) that brings [Si
 
 ---
 
+## Build
+
+From the repo root, run the build script:
+
+```bash
+./build-theme.sh
+```
+
+This builds the plugin in `theme-plugin` (via Gradle) and copies the resulting ZIP into **`dist/`**. The installable file will be something like `dist/signed-dark-pro-phpstorm-theme-1.0.0.zip`.
+
+---
+
 ## Installation
 
 ### As a theme plugin (UI + editor in one)
 
-1. Clone or download this repo and open the **theme-plugin** project in IntelliJ/PhpStorm (the `theme-plugin` directory, which has `build.gradle.kts`).
-2. Build and run: **Run → Run ‘theme-plugin’** (or run `./gradlew buildPlugin` in `theme-plugin` and install the ZIP from `theme-plugin/build/distributions` in PhpStorm).
-3. In PhpStorm: **Settings → Appearance & Behavior → Appearance → Theme → Signed Dark Pro**.
+1. **Build** the plugin: from the repo root run `./build-theme.sh`. The ZIP is in **`dist/`** (e.g. `dist/signed-dark-pro-phpstorm-theme-1.0.0.zip`).
+2. In PhpStorm: **Settings → Plugins** → gear icon → **Install Plugin from Disk...** → choose the ZIP from `dist/`.
+3. Restart PhpStorm, then **Settings → Appearance & Behavior → Appearance → Theme → Signed Dark Pro**.
 
 ### Editor scheme only (syntax colors)
 

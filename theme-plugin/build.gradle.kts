@@ -23,7 +23,7 @@ java {
 sourceSets {
     named("main") {
         resources {
-            srcDir("../phpstorm-theme")
+            srcDir("../theme")
         }
     }
 }
