@@ -1,0 +1,23 @@
+<idea-plugin>
+  <id>com.kennyscott.signed-dark-pro.phpstorm-theme</id>
+  <name>Signed Dark Pro for PhpStorm</name>
+  <vendor url="https://github.com/kennyscott">Kenny Scott</vendor>
+ <description><![CDATA[
+  <p>Signed Dark Pro for PhpStorm, slightly modified for a more vibrant look.</p>
+
+  <p><b>Author:</b> Kenny Scott<br/>
+  <b>Original VS Code theme author:</b> Alex Munene<br/>
+  <b>Original extension publisher:</b> enenumxela</p>
+
+  <p>
+  <b>Original project:</b><br/>
+  https://github.com/enenumxela/vscode-signed-dark-pro<br/>
+  <b>Issues:</b><br/>
+  https://github.com/enenumxela/vscode-signed-dark-pro/issues
+  </p>
+]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="signed.dark.pro.phpstorm" path="/signed-dark-pro.theme.json"/>
+  </extensions>
+</idea-plugin>

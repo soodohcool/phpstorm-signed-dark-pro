@@ -1,0 +1,12 @@
+<idea-plugin>
+  <version>1.0.0</version>
+  <idea-version since-build="252" until-build="252.*" />
+  <id>com.enenumxela.signed-dark-pro.phpstorm-theme</id>
+  <name>Signed Dark Pro for PhpStorm</name>
+  <vendor email="62714471+enenumxela@users.noreply.github.com" url="https://linkedin.com/in/enenumxela">Alex Munene</vendor>
+  <description><![CDATA[Signed Dark Pro for JetBrains PhpStorm with matching dark UI and syntax palette.]]></description>
+  <depends>com.intellij.modules.platform</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="signed.dark.pro.phpstorm" path="/signed-dark-pro.theme.json" />
+  </extensions>
+</idea-plugin>
